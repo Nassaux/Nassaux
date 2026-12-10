@@ -1,0 +1,22 @@
+### Hi, I'm Antoine 👋
+
+Business analyst with 8+ years in B2B tech sales across EMEA (VMware, Lenovo, Oracle). I build dashboards, automated reporting and data pipelines that show where revenue and margin come from, and I run a 24/7 automated trading system as a side project.
+
+Based in Spain · French, English, Spanish, Dutch
+
+**Stack:** Python (pandas, scikit-learn, FastAPI) · SQL / BigQuery · Power BI (DAX) · Tableau · Excel · Git · Salesforce
+
+#### Featured projects
+
+| Project | What it shows | Tools |
+|---|---|---|
+| [Polymarket BTC Research](https://github.com/Nassaux/polymarket-btc-research) | Always-on trading system: architecture, out-of-sample research framework, decision log | Python, pandas, Railway, APIs |
+| [SDR KPI Dashboard](https://github.com/Nassaux/SDR-KPI-Dashboard) | SDR performance, pipeline and campaign conversion: the reporting I used to build at VMware | Power BI, DAX |
+| [Employee Churn Prediction](https://github.com/Nassaux/Employee-Churn-Prediction) | End-to-end ML: EDA, model comparison, churn drivers, HR recommendations | Python, scikit-learn |
+| [Big Mac Index API](https://github.com/Nassaux/bigmac-api) | Deployed REST API serving price data with derived metrics | Python, FastAPI, Render |
+| [Small Business Financial Dashboard](https://github.com/Nassaux/Small-Business-Financial-Dashboard) | Revenue, cost and margin tracking for a small manufacturer | Google Sheets, Power BI |
+| [Cyclistic NYC](https://github.com/Nassaux/Cyclistic-NYC) | Geospatial SQL joins and weather enrichment on millions of trips | BigQuery, Tableau |
+
+#### Find me
+
+[LinkedIn](https://www.linkedin.com/in/nassaux) · [Tableau Public](https://public.tableau.com/app/profile/antoine.nassaux) · [Medium](https://medium.com/@antoinenassaux)
