@@ -10,6 +10,7 @@ Based in Spain · French, English, Spanish, Dutch
 
 | Project | What it shows | Tools |
 |---|---|---|
+| [TradFi Portfolio Dashboard](https://github.com/Nassaux/tradfi-portfolio-dashboard) | Does dropping bonds from a permanent portfolio pay off after Spanish tax? Data pipeline, rebalancing simulation, IRPF engine, [live dashboard](https://nassaux.github.io/tradfi-portfolio-dashboard/) | Python, pandas, Plotly, pytest |
 | [Polymarket BTC Research](https://github.com/Nassaux/polymarket-btc-research) | Always-on trading system: architecture, out-of-sample research framework, decision log | Python, pandas, Railway, APIs |
 | [SDR KPI Dashboard](https://github.com/Nassaux/SDR-KPI-Dashboard) | SDR performance, pipeline and campaign conversion: the reporting I used to build at VMware | Power BI, DAX |
 | [Employee Churn Prediction](https://github.com/Nassaux/Employee-Churn-Prediction) | End-to-end ML: EDA, model comparison, churn drivers, HR recommendations | Python, scikit-learn |
