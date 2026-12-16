@@ -12,9 +12,9 @@ Based in Spain · French, English, Spanish, Dutch
 |---|---|---|
 | [SDR KPI Dashboard](https://github.com/Nassaux/SDR-KPI-Dashboard) | SDR and campaign reporting I built at VMware, rebuilt with a [live dashboard](https://nassaux.github.io/SDR-KPI-Dashboard/) and analysis: speed to lead, mix-adjusted SDR benchmarks, stale pipeline | Power BI, DAX, Python, Plotly |
 | [TradFi Portfolio Dashboard](https://github.com/Nassaux/tradfi-portfolio-dashboard) | Does dropping bonds from a permanent portfolio pay off after Spanish tax? Data pipeline, rebalancing simulation, IRPF engine, [live dashboard](https://nassaux.github.io/tradfi-portfolio-dashboard/) | Python, pandas, Plotly, pytest |
+| [Big Mac Index](https://github.com/Nassaux/big-mac-index) | Which currencies look cheap or expensive, according to a burger: reproduces The Economist's index, [live map](https://nassaux.github.io/big-mac-index/), REST API, monthly auto-refresh | Python, FastAPI, GitHub Actions, Tableau |
 | [Polymarket BTC Research](https://github.com/Nassaux/polymarket-btc-research) | Always-on trading system: architecture, out-of-sample research framework, decision log | Python, pandas, Railway, APIs |
 | [Employee Churn Prediction](https://github.com/Nassaux/Employee-Churn-Prediction) | End-to-end ML: EDA, model comparison, churn drivers, HR recommendations | Python, scikit-learn |
-| [Big Mac Index API](https://github.com/Nassaux/bigmac-api) | Deployed REST API serving price data with derived metrics | Python, FastAPI, Render |
 | [Small Business Financial Dashboard](https://github.com/Nassaux/Small-Business-Financial-Dashboard) | Revenue, cost and margin tracking for a small manufacturer | Google Sheets, Power BI |
 | [Cyclistic NYC](https://github.com/Nassaux/Cyclistic-NYC) | Geospatial SQL joins and weather enrichment on millions of trips | BigQuery, Tableau |
 
