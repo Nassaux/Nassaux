@@ -1,10 +1,10 @@
 ### Hi, I'm Antoine 👋
 
-Business analyst with 8+ years in B2B tech sales across EMEA (VMware, Lenovo, Oracle). I build dashboards, automated reporting and data pipelines that show where revenue and margin come from, and I run a 24/7 automated trading system as a side project.
+Business analyst with 8+ years in B2B tech sales across EMEA (VMware, Lenovo, Oracle). I build dashboards, automated reporting and data pipelines for small businesses and sales teams that show where revenue and margin come from, and I run a 24/7 automated trading system as a side project.
 
 Based in Spain · French, English, Spanish, Dutch
 
-**Stack:** Python (pandas, scikit-learn, FastAPI) · SQL / BigQuery · Power BI (DAX) · Tableau · Excel · Git · Salesforce
+**Stack:** Python (pandas, scikit-learn, FastAPI) · SQL / BigQuery · Power BI (DAX) · Tableau · Excel · Git / GitHub Actions · Salesforce
 
 #### Featured projects
 
