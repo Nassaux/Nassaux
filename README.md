@@ -4,7 +4,7 @@ Business analyst with 8+ years in B2B tech sales across EMEA (VMware, Lenovo, Or
 
 Based in Spain · French, English, Spanish, Dutch
 
-**Stack:** Python (pandas, scikit-learn, FastAPI) · SQL / BigQuery · Power BI (DAX) · Tableau · Excel · Git / GitHub Actions · Salesforce
+**Stack:** Python (pandas, scikit-learn, FastAPI, Streamlit) · SQL / BigQuery / SQLite · Power BI (DAX) · Tableau · Excel · Git / GitHub Actions · Salesforce · AI-assisted development
 
 #### Featured projects
 
@@ -16,7 +16,6 @@ Based in Spain · French, English, Spanish, Dutch
 | [TradFi Portfolio Dashboard](https://github.com/Nassaux/tradfi-portfolio-dashboard) | Does dropping bonds from a permanent portfolio pay off after Spanish tax? Data pipeline, rebalancing simulation, IRPF engine, [live dashboard](https://nassaux.github.io/tradfi-portfolio-dashboard/) | Python, pandas, Plotly, pytest |
 | [Big Mac Index](https://github.com/Nassaux/big-mac-index) | Which currencies look cheap or expensive, according to a burger: reproduces The Economist's index, [live map](https://nassaux.github.io/big-mac-index/), REST API, monthly auto-refresh | Python, FastAPI, GitHub Actions, Tableau |
 | [Polymarket BTC Research](https://github.com/Nassaux/polymarket-btc-research) | Always-on trading system: architecture, out-of-sample research framework, decision log | Python, pandas, Railway, APIs |
-| [Cyclistic NYC](https://github.com/Nassaux/Cyclistic-NYC) | Geospatial SQL joins and weather enrichment on millions of trips | BigQuery, Tableau |
 
 #### Find me
 
